@@ -1,0 +1,57 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Courier New', monospace;
+}
+
+#topbar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #0a0e14;
+  color: #5fd3ff;
+  padding: 8px 14px;
+  border-bottom: 1px solid #133040;
+  font-size: 13px;
+  box-sizing: border-box;
+}
+
+#topbar .brand {
+  font-weight: bold;
+  letter-spacing: 2px;
+  color: #ffd75f;
+}
+
+#topbar .sub {
+  color: #6c8a99;
+  flex: 1;
+}
+
+#topbar .conn {
+  padding: 2px 8px;
+  border-radius: 3px;
+  font-size: 11px;
+}
+
+#topbar .conn.connected {
+  background: #103b1f;
+  color: #6fe08a;
+}
+
+#topbar .conn.disconnected {
+  background: #3b1010;
+  color: #ff8a8a;
+}
+
+#terminal {
+  position: absolute;
+  top: 38px;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  padding: 8px;
+  box-sizing: border-box;
+}

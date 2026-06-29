@@ -1,0 +1,12 @@
+services:
+  tradewars:
+    build: .
+    container_name: tradewars
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - PORT=8080
+      - TW_DATA_DIR=/app/data
+    restart: unless-stopped
